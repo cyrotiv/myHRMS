@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HRMS Evaluation MVP - Phase 2</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>HR Management System - Phase 2 MVP</h1>
+        <p>+ Template Routing Rules + Reporting and Export</p>
+      </div>
+      <div class="session-bar">
+        <label>
+          Acting As
+          <select id="activeUserSelect"></select>
+        </label>
+        <div id="activeRolePill" class="pill"></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <nav class="tabs" id="tabs">
+        <button class="tab active" data-tab="dashboard">Dashboard</button>
+        <button class="tab" data-tab="org">Org & Employees</button>
+        <button class="tab" data-tab="goals">KPI Goals</button>
+        <button class="tab" data-tab="reviews">Reviews</button>
+        <button class="tab" data-tab="templates">Templates & Routing</button>
+        <button class="tab" data-tab="reports">Reports & Export</button>
+        <button class="tab" data-tab="checklist">Evaluation Scorecard</button>
+      </nav>
+
+      <section id="dashboard" class="panel active"></section>
+      <section id="org" class="panel"></section>
+      <section id="goals" class="panel"></section>
+      <section id="reviews" class="panel"></section>
+      <section id="templates" class="panel"></section>
+      <section id="reports" class="panel"></section>
+      <section id="checklist" class="panel"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
